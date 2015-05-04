@@ -1,4 +1,5 @@
 Categorias que contiene el UGK:
+***
 1. AI
 1. Collision
 1. Graphics
@@ -11,6 +12,13 @@ Categorias que contiene el UGK:
 1. Sound
 
 Adicionalmente hay librerías complementarias:
+***
 1. stdafx.h
 1. targetver.h
-1. 
+1. UGK.h
+1. UGKalgebra.h
+1. UGKCharacter.h
+1. UGKLog.h
+1. UGKOS.h
+1. UGKPhysics.h
+1. UGKScore.h
