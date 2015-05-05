@@ -1,1 +1,0 @@
-¡Bienvenidos al UPVGameKernel wiki!
