@@ -1,4 +1,4 @@
-[[Home]]
-[[API by Category]]
-[[AI]]
-[[Collision]]
+* [[Home]]
+* [[API by Category]]
+* [[Ai]]
+* [[Collision]]
