@@ -1,4 +1,4 @@
-Categorias que contiene el UGK:
+**Categories UGK:**
 ***
 1. [[AI]]
 1. Collision
@@ -11,7 +11,8 @@ Categorias que contiene el UGK:
 1. SceneGraph
 1. Sound
 
-Adicionalmente hay librerías complementarias:
+***
+**Additional libraries:**
 ***
 1. stdafx.h
 1. targetver.h
