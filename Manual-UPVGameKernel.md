@@ -1,1 +1,0 @@
-En este manual se va a explicar, como se utiliza el **UPVGameKernel**.
