@@ -1,3 +1,3 @@
 
-¡Bienvenidos al UPVGameKernel wiki!
+Welcome to UPVGameKernel wiki!
 
