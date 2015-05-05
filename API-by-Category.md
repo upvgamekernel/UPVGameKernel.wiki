@@ -1,7 +1,7 @@
 **Categories UGK:**
 ***
-1. AI
-1. Collision
+1. [[AI]]
+1. [[Collision]]
 1. Graphics
 1. Hardware
 1. IO
