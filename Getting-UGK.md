@@ -1,1 +1,1 @@
-The necessary steps you need to use the UGK
+The necessary steps you need to install the UGK
