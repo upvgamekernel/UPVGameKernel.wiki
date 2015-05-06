@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Getting UGK]]
-* [[API by Category]]
+* [[UGK API by Category]]
   * [[Ai]]
   * [[Collision]]
 * [[UGK Wiki Help]]
