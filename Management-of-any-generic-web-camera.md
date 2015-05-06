@@ -1,5 +1,4 @@
 **Prefix:** UGKWEBCAM_H	for class Web Cam
-***
 > Base class for the management of any generic web camera
 
 ```cpp
