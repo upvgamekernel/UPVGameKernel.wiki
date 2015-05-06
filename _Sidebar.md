@@ -3,4 +3,6 @@
 * [[UGK API by Category]]
   * [[Ai]]
   * [[Collision]]
+  * [[Graphics]]
+  * [[Hardware]]
 * [[UGK Wiki Help]]
