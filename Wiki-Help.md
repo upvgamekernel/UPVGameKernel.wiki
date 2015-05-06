@@ -1,0 +1,1 @@
+Instructions for create wiki pages
