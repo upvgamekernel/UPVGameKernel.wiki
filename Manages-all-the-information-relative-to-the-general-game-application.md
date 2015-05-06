@@ -1,5 +1,7 @@
 **Prefix:** CHW_
 
+> It is implemented as a singleton. This is not the game singleton
+
 ```cpp
 
 namespace UGK
