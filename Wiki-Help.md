@@ -1,1 +1,1 @@
-Instructions for create wiki pages
+Instructions to create wiki pages
