@@ -11,4 +11,4 @@ Libraries of IO:
   1. UGKLeapGestureTreatment.h - [[Class Gesture Treatment]]
 
 * **Wiimote**
-  1. UGKKeyboard.h - [[Class for using a Wiimote device)]]
+  1. UGKKeyboard.h - [[Class for using a Wiimote device]]
