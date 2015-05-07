@@ -3,3 +3,26 @@
 1. [Login to Github](https://github.com/login)
 2. Add new wiki pages directly to your repository using the web interface. [Adding wiki pages](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
 3. Now we can start editing our new page. We can see how to edit a page (in Markdown mode) with different components. The buttons on the top, help us to be easier for us to accomplish the task. If you do not want to use the buttons in the edit mode Markdown, we use the following syntax
+
+```txt
+     # Text: Big title
+     ## Text: This would be a middleweight title
+     ### Text: Small Title
+     [[Page name to link]]: Link to a Wiki page
+     [External link Text](http://www.google.com): Link to an external page to the Wiki
+     ![Alt text to image](http://www.destination.com/img/image.png): Image and alternative text
+     **Text**: Bold text
+     _text_: Italics
+     ```xml
+     <tag> XML code </ tag>
+     ```: This write a block of XML code
+     ```txt
+     Code plaintext
+     ```: This write a block of code in plain text
+     + Text element unnumbered list
+     - Text: unnumbered item list
+     * Text: unnumbered item list
+     1. Text: Element numbered list
+     ***: Separator
+     > Text: Text Block
+```
