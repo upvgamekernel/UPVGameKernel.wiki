@@ -31,5 +31,11 @@ GitHub Wiki allows us to clone our repository to our local repository. This will
 
 Open the git shell an write: git clone https://github.com/upvgamekernel/UPVGameKernel/wiki
 
+***
+
+**To commit correctly:**
+ 1. git commit -a -m "Some text to describe what are you commiting"
+ 2. git pull
+ 3. git push
 
 
