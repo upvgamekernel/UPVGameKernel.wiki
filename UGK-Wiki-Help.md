@@ -1,4 +1,4 @@
-### Instructions to create wiki pages
+## Instructions to create wiki pages
 
 1. [Login to Github](https://github.com/login)
 2. Add new wiki pages directly to your repository using the web interface. [Adding wiki pages](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
