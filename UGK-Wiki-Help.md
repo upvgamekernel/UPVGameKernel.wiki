@@ -26,3 +26,10 @@
      ***: Separator
      > Text: Text Block
 ```
+
+GitHub Wiki allows us to clone our repository to our local repository. This will allow us to work offline with all files. Download [Git shell for windows](https://msysgit.github.io/) here. We need to use some [command lines](https://help.github.com/articles/pushing-to-a-remote/) with git shell, you can review the command line link. 
+
+Open the git shell an write: git clone https://github.com/upvgamekernel/UPVGameKernel/wiki
+
+
+
