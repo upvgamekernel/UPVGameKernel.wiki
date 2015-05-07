@@ -33,7 +33,7 @@ Open the git shell an write: git clone https://github.com/upvgamekernel/UPVGameK
 
 ***
 
-**To commit correctly:**
+**Commit correctly:**
  1. git commit -a -m "Some text to describe what are you commiting"
  2. git pull
  3. git push
